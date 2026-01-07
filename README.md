@@ -228,6 +228,14 @@ Comprehensive documentation is available in the [`CURSOR/`](./CURSOR/) folder:
 
 See [CURSOR/README.md](./CURSOR/README.md) for a complete documentation index.
 
+## Roadmap
+
+See [TODO.md](./TODO.md) for planned features and improvements, including:
+- Image paste and direct JSON prompt generation
+- Settings page for system prompt management
+- Enhanced CLI interface
+- Node and graph workflow editing interface
+
 ## License
 
 MIT License
