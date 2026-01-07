@@ -2,6 +2,8 @@
 
 A Python system that uses Google's Gemini API to analyze images and generate structured JSON prompts. Perfect for creating prompts for image generation models or documenting image characteristics.
 
+🌐 **Live Demo**: [https://json-prompt.streamlit.app/](https://json-prompt.streamlit.app/)
+
 ## Features
 
 - 📝 **Description to JSON**: Convert text descriptions into structured JSON prompts
